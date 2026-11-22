@@ -1,87 +1,108 @@
-# Ultimate shadcn-ui List ✨
+# Ultimate shadcn/ui List ✨
 
-Welcome to the Ultimate shadcn-ui List! This repository compiles various resources, tools, and libraries for shadcn-ui, making it easier for developers to find the right tools for their shadcn-ui needs.
+A curated, up-to-date reference for **shadcn/ui** — covering the modern 2026 ecosystem (Base UI / Radix / React Aria primitives, Tailwind CSS v4, React 19, `shadcn/cli` v4, Registry 2.0, AI Elements, and MCP/Skills for coding agents).
+
+> **For AI Coding Agents:** Read [`AGENTS.md`](./AGENTS.md) first for CLI v4 commands, project-context inspection (`npx shadcn@latest info --json`), MCP configuration, and strict component composition rules.
 
 ## Table of Contents
 
-- [Official](#official)
-- [Articles](#articles)
-- [Templates](#templates)
-- [Tools and Extensions](#tools-and-extensions)
-- [Component Libraries](#component-libraries)
-- [Videos](#videos)
+- [Official Resources & AI Context](#official-resources--ai-context)
+- [What's New in Modern shadcn/ui (2025–2026)](#whats-new-in-modern-shadcnui-20252026)
+- [AI Agent Tooling (MCP, Skills & AI Elements)](#ai-agent-tooling-mcp-skills--ai-elements)
+- [Installation & CLI Workflows](#installation--cli-workflows)
+- [Registries & Ecosystem](#registries--ecosystem)
+- [Guides & Deep Dives](#guides--deep-dives)
 - [Contributing](#contributing)
 - [License](#license)
 
-## Official
+---
 
-- [shadcn-ui Documentation](https://ui.shadcn.com/docs) - Official shadcn-ui documentation.
+## Official Resources & AI Context
 
-## Articles
-
-- [Mastering Shadcn UI Components](https://www.freecodecamp.org/news/mastering-shadcn-ui-components/) - Comprehensive guide on mastering shadcn-ui components. :contentReference[oaicite:0]{index=0}
-- [Complete Step by Step Tutorial on shadcn UI](https://dev.to/nnnirajn/complete-step-by-step-tutorials-on-shadcn-4dcb) - A detailed tutorial for beginners to get started with shadcn UI. :contentReference[oaicite:1]{index=1}
-- [Exploring the ShadCN UI Library: A Comprehensive Guide](https://dev.to/gimkelum/exploring-the-shadcn-ui-library-a-comprehensive-guide-4l0b) - An in-depth exploration of the ShadCN UI library and its features. :contentReference[oaicite:2]{index=2}
-- [Shadcn UI Adoption Guide: Overview, Examples, and Alternatives](https://blog.logrocket.com/shadcn-ui-adoption-guide/) - Insights into adopting shadcn UI in your projects, with examples and alternatives. :contentReference[oaicite:3]{index=3}
-- [How to Use Shadcn UI with a React Project](https://dev.to/sanditzz/how-to-use-shadcn-ui-with-a-react-project-gfh) - A guide on integrating shadcn UI into React projects. :contentReference[oaicite:4]{index=4}
-
-## Templates
-
-- [shadcn-ui Starter Template](https://github.com/shadcn/ui/tree/main/templates/next-template) - A starter template for projects using shadcn-ui.
-- [Next.js with shadcn-ui](https://ui.shadcn.com/docs) - Example of integrating shadcn-ui with Next.js.
-- [shadcn-ui Taxonomy](https://github.com/shadcn-ui/taxonomy) - An open-source application built using the new router, server components, and everything new in Next.js 13 (Starter).
-- [Turborepo Shadcn/UI & Tailwind CSS](https://github.com/henriqpohl/turborepo-shadcn-ui-tailwindcss) - Turborepo starter with Shadcn/UI & Tailwind CSS pre-configured for shared UI components.
-- [Next.js MDX Blog](https://github.com/ChangoMan/nextjs-mdx-blog) - Starter template built with Contentlayer, MDX, shadcn-ui, and Tailwind CSS.
-- [ChadNext](https://github.com/moinulmoin/chadnext) - Quick Starter Template for your Next project includes Next.js 14 App router, Shadcn UI, LuciaAuth, Prisma, Server Actions, Stripe, Internationalization, and more.
-- [Translate App](https://github.com/developaul/translate-app) - Translate App using TypeScript, Tailwind CSS, NextJS, Bun, shadcn/ui, AI-SDK/OpenAI, Zod, Vercel KV, Vercel Analytics, Upstash Rate Limit, Day.js, Pdf2Json.
-- [PasteCode.app](https://github.com/Quorin/PasteCode.app) - Pastebin alternative built with TypeScript, Next.js, Drizzle, Shadcn, RSC.
-- [FormBuilder](https://github.com/AlandSleman/FormBuilder) - UI-based codegen tool to easily create beautiful and type-safe @shadcn/ui forms.
-- [Echo Editor](https://github.com/Seedsa/echo-editor) - A modern WYSIWYG rich-text editor based on tiptap and shadcn-ui.
-- [Assistant UI](https://github.com/Yonom/assistant-ui) - A set of React components for AI chat, with integrations like Langchain, Vercel AI SDK, TailwindCSS, shadcn-ui, react-markdown, react-syntax-highlighter, React Hook Form, and more!
-- [Auto Form](https://github.com/vantezzen/auto-form) - A React component that automatically creates a @shadcn/ui form based on a zod schema.
-- [Remix Shadcn](https://github.com/jacob-ebey/remix-shadcn) - Remix + Vite + shadcn/ui starter template.
-- [Shadcn UI NextJS Boilerplate](https://github.com/horizon-ui/shadcn-nextjs-boilerplate) - Shadcn UI NextJS Boilerplate ⚡️ Free Open-source ChatGPT UI Dashboard Template - Horizon AI Boilerplate.
-- [Astro Shadcn UI Template](https://astro.build/themes/details/astro-shadcn-ui-template/) - This template helps you build apps with Astro, Tailwind CSS, and shadcn/ui.
-- [Next Shadcn Dashboard Starter](https://github.com/Kiranism/next-shadcn-dashboard-starter) - Admin Dashboard Starter with Next.js 14 and shadcn UI.
-- [TW Blocks](https://github.com/tommyjepsen/twblocks) - Website blocks to copy/paste - based on shadcn & Radix using Tailwind and Next.js.
-- [Next.js Shadcn v0 Template](https://github.com/diegofcornejo/nextjs-shadcn-v0-template) - Next.js 13 + Tailwind CSS + Shadcn + v0 AI Starter.
-- [Shadcn UI Next Template](https://github.com/shadcn-ui/next-template) - A Next.js 13 template for building apps with Radix UI and Tailwind CSS.
-- [Tailwindadmin](https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template) - Free Shadcn Dashboard Template Built On React and Tailwind CSS
-
-## Tools and Extensions
-
-- [raycast-shadcn](https://github.com/itsMapleLeaf/raycast-shadcn) - Raycast extension to browse shadcn/ui documentation, components, and examples. :contentReference[oaicite:5]{index=5}
-- [shadcn/ui Components Manager](https://plugins.jetbrains.com/plugin/22060-shadcn-ui-components-manager) - A plugin for JetBrains products to manage your shadcn/ui components across various frameworks. :contentReference[oaicite:6]{index=6}
-- [vscode-shadcn-ui-snippets](https://github.com/itsMapleLeaf/vscode-shadcn-ui-snippets) - A collection of VS Code snippets for faster development with shadcn-ui.
-
-## Component Libraries
-
-- **shadcn/ui with Radix UI**: Pre-built, accessible UI components based on Radix UI and TailwindCSS.
-- [UIblocks](https://uiblocks.dev) - Ready-to-use UI components with support for shadcn/ui and TailwindCSS.
-- [shadcn/ui Tailwind Kit](https://tailwind-kit.com) - Curated Tailwind components that work seamlessly with shadcn UI.
-
-## Videos
-
-- [Introduction to shadcn/ui](https://www.youtube.com/watch?v=ZxFfdz8cG9M) - A beginner-friendly walkthrough of using shadcn/ui in projects.
-- [Building Stunning UIs with shadcn](https://www.youtube.com/watch?v=3k7v_xuwKrU) - A deep dive into building complex UI components with shadcn and TailwindCSS.
-- [Top 10 Tips for shadcn-ui](https://www.youtube.com/watch?v=RTlW6oJHntY) - Best practices and tips for using shadcn/ui effectively.
-
-## Contributing
-
-Feel free to contribute to this list by submitting a pull request or opening an issue!
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/your-feature`).
-3. Commit your changes (`git commit -am 'Add some feature'`).
-4. Push to the branch (`git push origin feature/your-feature`).
-5. Create a new Pull Request.
-
-We appreciate your contributions to making this the ultimate resource for shadcn-ui!
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+| Resource | Purpose | Link |
+| :--- | :--- | :--- |
+| **Official Documentation** | Core components, theming, blocks, and charts | [ui.shadcn.com/docs](https://ui.shadcn.com/docs) |
+| **`llms.txt`** | LLM-optimized index of official documentation | [ui.shadcn.com/llms.txt](https://ui.shadcn.com/llms.txt) |
+| **CLI Reference** | `init`, `add`, `search`, `view`, `docs`, `diff`, `info`, `build`, `migrate` | [ui.shadcn.com/docs/cli](https://ui.shadcn.com/docs/cli) |
+| **Changelog** | Release history including CLI v4, Tailwind v4, and AI Elements | [ui.shadcn.com/docs/changelog](https://ui.shadcn.com/docs/changelog) |
+| **`components.json` Spec** | Project aliases, Tailwind config, and namespaced registries | [ui.shadcn.com/docs/components-json](https://ui.shadcn.com/docs/components-json) |
 
 ---
 
-Thank you for using the Ultimate shadcn-ui List! Happy coding!
+## What's New in Modern shadcn/ui (2025–2026)
+
+- **Multi-Base Primitive Support (Base UI Default):** New projects default to **Base UI** (as of July 2026), while **Radix UI** (`shadcn init -b radix`) and **React Aria** (`shadcn init -b aria`) remain first-class supported options ([shadcn/ui Components Guide](https://www.pegasusdesignsystem.com/blog/shadcn-ui-components)).
+- **Tailwind CSS v4 & OKLCH Theming:** Full support for `@theme` and `@theme inline`, OKLCH color tokens (replacing HSL in new projects), and `tailwind-merge` v3 in the `cn` utility ([Tailwind v4 Docs](https://ui.shadcn.com/docs/tailwind-v4), [CLI Docs](https://ui.shadcn.com/docs/cli)).
+- **React 19 Compatibility:** Removed `forwardRef` wrappers in favor of direct `ref` props, added `data-slot` attributes to every primitive for targeted styling, deprecated `default` style in favor of `new-york`, and deprecated `toast` in favor of `sonner` ([Tailwind v4 & React 19 Changelog](https://ui.shadcn.com/docs/changelog/2025-02-tailwind-v4), [React 19 Docs](https://ui.shadcn.com/docs/react-19)).
+- **`shadcn/cli` v4 (March 2026):** Introduced `shadcn/skills`, presets, `--dry-run` and `--diff` flags for safe updates, monorepo support, and `shadcn migrate` helpers (`cn`, `icons`, `base-color`) ([CLI v4 Changelog](https://ui.shadcn.com/docs/changelog/2026-03-cli-v4), [CLI Docs](https://ui.shadcn.com/docs/cli)).
+- **Private GitHub Registries (August 2026):** Support for private GitHub repositories as component registries alongside namespaced `@namespace` registries and environment-variable authentication ([Changelog](https://ui.shadcn.com/docs/changelog), [MCP Server Docs](https://ui.shadcn.com/docs/mcp)).
+
+---
+
+## AI Agent Tooling (MCP, Skills & AI Elements)
+
+### 1. Official shadcn MCP Server
+Connect Claude Code, Cursor, VS Code, Codex, or OpenCode directly to public, third-party, or private registries so agents can browse, search, and install components with natural language ([MCP Server Docs](https://ui.shadcn.com/docs/mcp)):
+
+```bash
+pnpm dlx shadcn@latest mcp init --client claude
+```
+
+### 2. `shadcn/skills`
+Install project-aware agent context that automatically runs `shadcn info --json`, enforces composition patterns (`FieldGroup`, `ToggleGroup`, semantic tokens), and matches your configured base primitive (`base`, `radix`, or `aria`) ([Skills Docs](https://ui.shadcn.com/docs/skills)):
+
+```bash
+pnpm dlx skills add shadcn/ui
+```
+
+### 3. AI Elements (Agentic UI Patterns)
+21 copy-paste compositions built on `Trace` and `shadcn/ui` primitives for agentic and AI chat interfaces — including `Chain of Thought`, `Chat`, `Checkpoint`, `Confirmation`, `Context`, `File Tree`, `Inline Citation`, `Message`, `Model Selector`, `Plan`, `Prompt Input`, `Queue`, `Reasoning`, `Sources`, `Stack Trace`, `Subagent`, `Suggestion`, `Task`, `Terminal`, `Test Results`, and `Tool` ([AI Elements Docs](https://ui.shadcn.com/docs/ai-elements), [October 2026 Changelog](https://ui.shadcn.com/docs/changelog/2026-10-ai-elements)).
+
+### 4. Community MCP Servers
+- [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) — Multi-framework MCP server (React, Svelte 5, Vue, React Native) with v4 component, block, and demo retrieval.
+
+---
+
+## Installation & CLI Workflows
+
+- **Vite + Tailwind v4:** [Vite Installation Guide](https://ui.shadcn.com/docs/installation/vite) | [Step-by-Step Vite + Tailwind v4 Walkthrough](https://shadcnstudio.com/blog/how-to-set-up-shadcn-with-tailwind-4-using-vite/)
+- **Manual Setup:** [Manual Installation Guide](https://ui.shadcn.com/docs/installation/manual)
+- **Safe Component Upgrades:** Always preview changes before overwriting customized components ([Components Guide](https://www.pegasusdesignsystem.com/blog/shadcn-ui-components)):
+
+```bash
+npx shadcn@latest add button --dry-run
+npx shadcn@latest add button --diff
+```
+
+---
+
+## Registries & Ecosystem
+
+- **Registry Directory:** Discover community and third-party registries ([Registry Directory](https://ui.shadcn.com/docs/directory?page=3))
+- **Registry MCP Support:** Guide for registry authors exposing components to AI assistants ([Registry MCP Docs](https://ui.shadcn.com/docs/registry/mcp))
+- **Agent-Ready Registry Architecture:** Practical guide to namespaces, `.md` doc URLs, `llms.txt`, and private registries ([HextaUI Guide](https://hextaui.com/blog/agent-ready-shadcn-registry))
+- **Design System Integration with MCP:** Understanding what MCP gives an agent vs. design-system tokens ([Supernova.io Analysis](https://www.supernova.io/blog/shadcn-mcp-design-system))
+
+---
+
+## Guides & Deep Dives
+
+- [shadcn/ui Components Explained: The CLI, Registry, and Theming](https://www.pegasusdesignsystem.com/blog/shadcn-ui-components) — Clear breakdown of ownership, Base UI vs. Radix, and merge-based updates.
+- [React 19 Compatibility Overview](https://deepwiki.com/shadcn-ui/ui/10.2-react-19-compatibility) — DeepWiki breakdown of `forwardRef` removal, `data-slot`, and OKLCH migration.
+
+---
+
+## Contributing
+
+Contributions are welcome! To add a resource or fix a link:
+
+1. Fork the repository.
+2. Create a feature branch (`git checkout -b feature/your-addition`).
+3. Verify every URL points to a live, canonical resource (no placeholder or tracking links).
+4. Commit your changes and open a Pull Request.
+
+---
+
+## License
+
+This project is licensed under the MIT License. See [`LICENSE`](./LICENSE) for details.
