@@ -5,3 +5,12 @@ pre-commit:
   jobs:
     - name: secrets
       run: gitleaks git --pre-commit --staged --redact --no-banner
+
+commit-msg:
+  jobs:
+    - name: no-coauthors
+      run: |
+        if grep -qi '^co-authored-by:' {1}; then
+          echo "Co-authored-by trailers are not allowed in this repository." >&2
+          exit 1
+        fi
